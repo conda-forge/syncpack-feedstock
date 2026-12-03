@@ -1,5 +1,5 @@
 context:
-  version: "15.3.5"
+  version: "15.4.0"
 
 package:
   name: syncpack
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://github.com/JamieMason/syncpack/archive/refs/tags/${{ version }}.tar.gz
-  sha256: 9039590189a495bab247b73ee82d7d40a34689037cc7dbdcf78f940b332ddc5c
+  sha256: 4c9194f6cf2ce1199f3de5e83cd5b1d7180276214888199564c8464c11d1de4a
 
 build:
   number: 0
